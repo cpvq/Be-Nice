@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "benice",
+  "version": "${version}",
+  "name": "Be Nice",
+  "description": "Stops hurtful messages from being sent, and filters them out of what you see coming from others.",
+  "authors": ["Cpvq"],
+  "contact": {},
+  "license": "MPL-2.0",
+  "icon": "assets/benice/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.benice.BeNiceClient"
+    ]
+  },
+  "mixins": [
+    "benice.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.18",
+    "minecraft": ">=1.21.11",
+    "fabric-api": "*"
+  }
+}
